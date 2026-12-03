@@ -1,0 +1,7 @@
+project: savantenvs/nano-node
+target: fuzz_messages
+
+cmds:
+  - cmd: /mayhem/fuzz_messages
+    libfuzzer: true
+    timeout: 5

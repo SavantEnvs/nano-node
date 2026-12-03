@@ -1,0 +1,27 @@
+[node]
+peering_port = 7075
+bandwidth_limit = 10485760
+preconfigured_peers = ["peering.nano.org"]
+preconfigured_representatives = ["nano_1111111111111111111111111111111111111111111111111111hifc8npp"]
+work_peers = ["127.0.0.1:7076"]
+
+[node.websocket]
+enable = true
+port = 7078
+
+[node.ipc.tcp]
+enable = false
+port = 7077
+
+[node.lmdb]
+map_size = 274877906944
+
+[rpc]
+enable = true
+
+[opencl]
+enable = false
+
+address = "::1"
+port = 7076
+enable_control = false

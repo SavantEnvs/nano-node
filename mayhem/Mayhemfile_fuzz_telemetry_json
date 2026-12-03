@@ -1,0 +1,7 @@
+project: savantenvs/nano-node
+target: fuzz_telemetry_json
+
+cmds:
+  - cmd: /mayhem/fuzz_telemetry_json
+    libfuzzer: true
+    timeout: 5

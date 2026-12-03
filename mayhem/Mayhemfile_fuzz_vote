@@ -1,0 +1,7 @@
+project: savantenvs/nano-node
+target: fuzz_vote
+
+cmds:
+  - cmd: /mayhem/fuzz_vote
+    libfuzzer: true
+    timeout: 5
